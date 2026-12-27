@@ -1,0 +1,1050 @@
+{
+  "total": 249,
+  "checked": 249,
+  "unverified": 0,
+  "affected_repositories": 35,
+  "frame_selected_unverified": 0,
+  "frame_selected_confirmed_unverified": 0,
+  "evidenced_set_changes": 4,
+  "evidence_category_changes": 31,
+  "selected_launcher_changes": 11,
+  "frame_selected_launcher_changes": 10,
+  "frame_selected_confirmed_with_selection_changes": 10,
+  "selected_repos_losing_all_evidenced_launchers": 1,
+  "spare_passers_affected": 1,
+  "affected": [
+    {
+      "name": "Slackadays/Clipboard",
+      "sha": "da607a6736605fe1e1b2aff629b913f4f342d5d8",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "install.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "install.sh"
+      ],
+      "strict_selection": [
+        "install.sh"
+      ]
+    },
+    {
+      "name": "unhappychoice/gitlogue",
+      "sha": "40b4dceae0f7b7c0a8be3890bb7a532c2c4fea68",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "install.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "install.sh",
+        "generate_changelog.sh"
+      ],
+      "strict_selection": [
+        "install.sh",
+        "generate_changelog.sh"
+      ]
+    },
+    {
+      "name": "gke-labs/kubectl-ai",
+      "sha": "062cd064914be6bff206efa985126a70c4def198",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "install.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "install.sh"
+      ],
+      "strict_selection": [
+        "install.sh"
+      ]
+    },
+    {
+      "name": "ajeetdsouza/zoxide",
+      "sha": "155acd3c836306a662b02983e4b77bcfe3a5e9dd",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "install.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "install.sh"
+      ],
+      "strict_selection": [
+        "install.sh"
+      ]
+    },
+    {
+      "name": "jarun/nnn",
+      "sha": "7efba9c2114b79bc4d977f1bd339a0727160a3b6",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [
+        "misc/quickstart.sh"
+      ],
+      "added_paths": [],
+      "category_changes": {},
+      "historical_selection": [
+        "plugins/renamer",
+        "misc/quickstart.sh",
+        "plugins/stats",
+        "plugins/nuke",
+        "plugins/upload"
+      ],
+      "strict_selection": [
+        "plugins/renamer",
+        "plugins/stats",
+        "plugins/nuke",
+        "plugins/upload",
+        "plugins/launch"
+      ]
+    },
+    {
+      "name": "omlahore/RemoveMacAI",
+      "sha": "6a3eff21f7fed42183dd7b64b85e6bdeb56bbe7e",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "install.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "install.sh"
+      ],
+      "strict_selection": [
+        "install.sh"
+      ]
+    },
+    {
+      "name": "rgcr/m-cli",
+      "sha": "02e3f8f42aa02bb6dc801c6e509467ac9f4234a6",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "install.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "install.sh",
+        "m",
+        "plugins/usb",
+        "plugins/lock",
+        "plugins/restart"
+      ],
+      "strict_selection": [
+        "m",
+        "plugins/usb",
+        "plugins/lock",
+        "plugins/restart",
+        "plugins/airdrop"
+      ]
+    },
+    {
+      "name": "modem-dev/hunk",
+      "sha": "45cdfcb17a2c34d841e15f21ce26079743f6ba0f",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "install.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "install.sh"
+      ],
+      "strict_selection": [
+        "install.sh"
+      ]
+    },
+    {
+      "name": "nunomaduro/phpinsights",
+      "sha": "40ec760bc5a2a1329995f5f827e89acadf0dad39",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "bin/phpinsights": {
+          "before": [
+            "E-BINPATH",
+            "E-DOC"
+          ],
+          "after": [
+            "E-BINPATH"
+          ]
+        }
+      },
+      "historical_selection": [
+        "bin/phpinsights"
+      ],
+      "strict_selection": [
+        "bin/phpinsights"
+      ]
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "sha": "8ee1e2e4b8152a9368042d9387eca109422efdd3",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "install.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "install.sh",
+        "scripts/update_models.py"
+      ],
+      "strict_selection": [
+        "install.sh",
+        "scripts/update_models.py"
+      ]
+    },
+    {
+      "name": "alexpasmantier/television",
+      "sha": "d91ab5b6e005f8ea1017a67eecf2a034fadf8096",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "install.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "install.sh",
+        "scripts/update-channels.sh",
+        "scripts/bump.sh"
+      ],
+      "strict_selection": [
+        "install.sh",
+        "scripts/update-channels.sh",
+        "scripts/bump.sh"
+      ]
+    },
+    {
+      "name": "sleuth-io/sx",
+      "sha": "6b99fc722ca7b9186c8bf9a7588df8dba196f21e",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "install.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "install.sh"
+      ],
+      "strict_selection": [
+        "install.sh"
+      ]
+    },
+    {
+      "name": "alxrw/parm",
+      "sha": "18f497c7bdf9e519ba08dbac6721374ec515e342",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "scripts/install.sh": {
+          "before": [
+            "E-DOC",
+            "E-SCRIPTS"
+          ],
+          "after": [
+            "E-SCRIPTS"
+          ]
+        }
+      },
+      "historical_selection": [
+        "scripts/install.sh"
+      ],
+      "strict_selection": [
+        "scripts/install.sh"
+      ]
+    },
+    {
+      "name": "HynDuf/dotfiles",
+      "sha": "9be198a9ab5307ebd55633fe248607a9956bc074",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "bin/calendar-launcher": {
+          "before": [
+            "E-BINPATH",
+            "E-DOC"
+          ],
+          "after": [
+            "E-BINPATH"
+          ]
+        },
+        "bin/dunst-logger": {
+          "before": [
+            "E-BINPATH",
+            "E-DOC"
+          ],
+          "after": [
+            "E-BINPATH"
+          ]
+        },
+        "bin/noticenter": {
+          "before": [
+            "E-BINPATH",
+            "E-DOC"
+          ],
+          "after": [
+            "E-BINPATH"
+          ]
+        },
+        "bin/powermenu": {
+          "before": [
+            "E-BINPATH",
+            "E-DOC"
+          ],
+          "after": [
+            "E-BINPATH"
+          ]
+        },
+        "bin/screen-lock": {
+          "before": [
+            "E-BINPATH",
+            "E-DOC"
+          ],
+          "after": [
+            "E-BINPATH"
+          ]
+        },
+        "bin/wifimenu": {
+          "before": [
+            "E-BINPATH",
+            "E-DOC"
+          ],
+          "after": [
+            "E-BINPATH"
+          ]
+        }
+      },
+      "historical_selection": [
+        "bin/screen-lock",
+        "bin/noticenter",
+        "bin/dunst-logger",
+        "bin/wifimenu",
+        "bin/calendar-launcher"
+      ],
+      "strict_selection": [
+        "bin/sysfetch",
+        "bin/update-dotfiles",
+        "bin/screenshot",
+        "bin/spotify-rule",
+        "bin/screen-lock"
+      ]
+    },
+    {
+      "name": "Keyitdev/sddm-astronaut-theme",
+      "sha": "abb3163c724935af888ba5ea9ac0c4f22afd8048",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "setup.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "setup.sh"
+      ],
+      "strict_selection": [
+        "setup.sh"
+      ]
+    },
+    {
+      "name": "bpkg/bpkg",
+      "sha": "c7f5a467ec53e61d2344f5d1ab5766949c3bffdf",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "bpkg.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "bpkg.sh",
+        "setup.sh",
+        "lib/term/term.sh",
+        "scripts/fix-tag-history",
+        "scripts/update-versions.sh"
+      ],
+      "strict_selection": [
+        "setup.sh",
+        "lib/term/term.sh",
+        "bpkg.sh",
+        "scripts/fix-tag-history",
+        "scripts/update-versions.sh"
+      ]
+    },
+    {
+      "name": "canha/golang-tools-install-script",
+      "sha": "f252ea6773ae636e82f60a147111029c4defdc63",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "goinstall.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "goinstall.sh"
+      ],
+      "strict_selection": [
+        "goinstall.sh"
+      ]
+    },
+    {
+      "name": "pkgforge/soar",
+      "sha": "51ac188ce9cc304455659ea7f40c8ee7a1e39701",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "install.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "install.sh"
+      ],
+      "strict_selection": [
+        "install.sh"
+      ]
+    },
+    {
+      "name": "ayamir/nvimdots",
+      "sha": "f6918a42b961921e2f6c5e1202e6af124fe05f65",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "scripts/install.sh": {
+          "before": [
+            "E-DOC",
+            "E-SCRIPTS"
+          ],
+          "after": [
+            "E-SCRIPTS"
+          ]
+        }
+      },
+      "historical_selection": [
+        "scripts/install.sh"
+      ],
+      "strict_selection": [
+        "scripts/install.sh"
+      ]
+    },
+    {
+      "name": "kazhala/dotbare",
+      "sha": "791d8e08c7b121f7ecb3f2f1a1d763c682048740",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [
+        "helper/preview.sh"
+      ],
+      "added_paths": [],
+      "category_changes": {},
+      "historical_selection": [
+        "dotbare",
+        "scripts/fedit",
+        "scripts/funtrack",
+        "scripts/fbackup",
+        "scripts/fcheckout"
+      ],
+      "strict_selection": [
+        "dotbare",
+        "scripts/fedit",
+        "scripts/funtrack",
+        "scripts/fbackup",
+        "scripts/fcheckout"
+      ]
+    },
+    {
+      "name": "Alkindi42/tmux-bitwarden",
+      "sha": "168843c124f5a2940dab1d6ba4c925189781d6e9",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [
+        "scripts/lib/ui.sh"
+      ],
+      "added_paths": [],
+      "category_changes": {},
+      "historical_selection": [
+        "scripts/lib/ui.sh",
+        "plugin.tmux",
+        "scripts/main.sh"
+      ],
+      "strict_selection": [
+        "plugin.tmux",
+        "scripts/main.sh"
+      ]
+    },
+    {
+      "name": "fabioluciano/tmux-powerkit",
+      "sha": "43181b6eef1286ac5f5d450cce36d371e8d3de2c",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "tmux-powerkit.tmux": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "tmux-powerkit.tmux",
+        "bin/powerkit-render",
+        "bin/powerkit-plugin",
+        "bin/powerkit-binary-prompt",
+        "bin/powerkit-icon"
+      ],
+      "strict_selection": [
+        "bin/powerkit-render",
+        "bin/powerkit-plugin",
+        "tmux-powerkit.tmux",
+        "bin/powerkit-binary-prompt",
+        "bin/powerkit-icon"
+      ]
+    },
+    {
+      "name": "CzzzzzzJ/mdldm-maitian",
+      "sha": "f8771b6bdbcdbd6f864e70fee93df1ba2c9ddaf1",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "scripts/install.sh": {
+          "before": [
+            "E-DOC",
+            "E-SCRIPTS"
+          ],
+          "after": [
+            "E-SCRIPTS"
+          ]
+        }
+      },
+      "historical_selection": [
+        "src/hub.mjs",
+        "scripts/install-launchd.sh",
+        "scripts/install.sh"
+      ],
+      "strict_selection": [
+        "src/hub.mjs",
+        "scripts/install-launchd.sh",
+        "scripts/install.sh"
+      ]
+    },
+    {
+      "name": "stefanzweifel/git-auto-commit-action",
+      "sha": "f62d71e9bfe19036a90be3d1bf7230c28609d267",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "entrypoint.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "entrypoint.sh"
+      ],
+      "strict_selection": [
+        "entrypoint.sh"
+      ]
+    },
+    {
+      "name": "mono0926/LicensePlist",
+      "sha": "5017fc1bbb611d3708daaba3209fdb41b9cd1de7",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "install.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "install.sh",
+        "release.sh"
+      ],
+      "strict_selection": [
+        "release.sh",
+        "install.sh"
+      ]
+    },
+    {
+      "name": "hsaunders1904/pyautoenv",
+      "sha": "f88393aaa359c92820bfc62cb17a22d7edf02c28",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "pyautoenv.py": {
+          "before": [
+            "E-LOADER",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "pyautoenv.py"
+      ],
+      "strict_selection": [
+        "pyautoenv.py"
+      ]
+    },
+    {
+      "name": "MunifTanjim/tmux-suspend",
+      "sha": "1a2f806666e0bfed37535372279fa00d27d50d14",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "scripts/resume.sh": {
+          "before": [
+            "E-LOADER",
+            "E-SCRIPTS"
+          ],
+          "after": [
+            "E-SCRIPTS"
+          ]
+        },
+        "scripts/suspend.sh": {
+          "before": [
+            "E-LOADER",
+            "E-SCRIPTS"
+          ],
+          "after": [
+            "E-SCRIPTS"
+          ]
+        },
+        "suspend.tmux": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "suspend.tmux",
+        "scripts/suspend.sh",
+        "scripts/resume.sh"
+      ],
+      "strict_selection": [
+        "suspend.tmux",
+        "scripts/suspend.sh",
+        "scripts/resume.sh"
+      ]
+    },
+    {
+      "name": "sainnhe/tmux-fzf",
+      "sha": "ad64bb663096d497a8500469ecc64e9598058242",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "main.sh": {
+          "before": [
+            "E-LOADER",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        },
+        "scripts/session.sh": {
+          "before": [
+            "E-DOC",
+            "E-SCRIPTS"
+          ],
+          "after": [
+            "E-SCRIPTS"
+          ]
+        }
+      },
+      "historical_selection": [
+        "main.sh",
+        "scripts/window.sh",
+        "scripts/session.sh",
+        "main.tmux",
+        "scripts/menu.sh"
+      ],
+      "strict_selection": [
+        "scripts/window.sh",
+        "main.sh",
+        "main.tmux",
+        "scripts/menu.sh",
+        "scripts/command.sh"
+      ]
+    },
+    {
+      "name": "jaclu/tmux-menus",
+      "sha": "1943234dcb00b70595dc5662b70651896aa8823e",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "menus.tmux": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        },
+        "scripts/plugin_init.sh": {
+          "before": [
+            "E-LOADER",
+            "E-SCRIPTS"
+          ],
+          "after": [
+            "E-SCRIPTS"
+          ]
+        }
+      },
+      "historical_selection": [
+        "menus.tmux",
+        "scripts/plugin_init.sh",
+        "scripts/floating_pane_switch.sh",
+        "scripts/act_choose_tree.sh",
+        "scripts/list-sessions.sh"
+      ],
+      "strict_selection": [
+        "menus.tmux",
+        "scripts/floating_pane_switch.sh",
+        "scripts/act_choose_tree.sh",
+        "scripts/list-sessions.sh",
+        "scripts/floating_pane_helpers.sh"
+      ]
+    },
+    {
+      "name": "ntnyq/omz-plugin-pnpm",
+      "sha": "a5c3b08ca8e0dd0a2b929d4c938b9f3da7fa29db",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "install.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "install.sh"
+      ],
+      "strict_selection": [
+        "install.sh"
+      ]
+    },
+    {
+      "name": "alexwforsythe/tmux-which-key",
+      "sha": "85fb9756447b989f3b94e515d1e6ee7fec76cba2",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "plugin.sh.tmux": {
+          "before": [
+            "E-DOC",
+            "E-LOADER",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-LOADER",
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "plugin.sh.tmux",
+        "plugin/build.py",
+        "which-key.sh"
+      ],
+      "strict_selection": [
+        "plugin.sh.tmux",
+        "plugin/build.py",
+        "which-key.sh"
+      ]
+    },
+    {
+      "name": "wfxr/tmux-power",
+      "sha": "d69c4d7ffc64828ac5ac4b3056dacdd7ef51997f",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "tmux-power.tmux": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "tmux-power.tmux"
+      ],
+      "strict_selection": [
+        "tmux-power.tmux"
+      ]
+    },
+    {
+      "name": "matheusml/zsh-ai",
+      "sha": "cdd932d7afeb8cccf5f02136f6b23af252cab7c8",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [
+        "lib/providers/apfel.zsh"
+      ],
+      "added_paths": [],
+      "category_changes": {},
+      "historical_selection": [
+        "lib/providers/apfel.zsh"
+      ],
+      "strict_selection": []
+    },
+    {
+      "name": "yardnsm/tmux-1password",
+      "sha": "fee36493fe352e34f46f2e293a218a6667607b00",
+      "frame_selected": true,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "plugin.tmux": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        },
+        "scripts/main.sh": {
+          "before": [
+            "E-LOADER",
+            "E-SCRIPTS"
+          ],
+          "after": [
+            "E-SCRIPTS"
+          ]
+        }
+      },
+      "historical_selection": [
+        "plugin.tmux",
+        "scripts/main.sh"
+      ],
+      "strict_selection": [
+        "plugin.tmux",
+        "scripts/main.sh"
+      ]
+    },
+    {
+      "name": "darrenhinde/OpenAgentsControl",
+      "sha": "1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590",
+      "frame_selected": false,
+      "status": "checked",
+      "removed_paths": [],
+      "added_paths": [],
+      "category_changes": {
+        "update.sh": {
+          "before": [
+            "E-DOC",
+            "E-ROOT"
+          ],
+          "after": [
+            "E-ROOT"
+          ]
+        }
+      },
+      "historical_selection": [
+        "bin/oac.js",
+        "update.sh",
+        "install.sh",
+        "plugins/claude-code/scripts/install-context.sh",
+        "plugins/claude-code/scripts/cleanup-tmp.sh"
+      ],
+      "strict_selection": [
+        "bin/oac.js",
+        "install.sh",
+        "update.sh",
+        "plugins/claude-code/scripts/install-context.sh",
+        "plugins/claude-code/scripts/cleanup-tmp.sh"
+      ]
+    }
+  ],
+  "unverified_repositories": []
+}

@@ -1,0 +1,18 @@
+{
+  "controller": true,
+  "script_assisted": true,
+  "blind": false,
+  "independent_of_summary_code": true,
+  "positive_checked": 194,
+  "confirmation_conditions": 8,
+  "non_positive_checked": 30,
+  "sample_seed": 20261227,
+  "initial_agreed": 224,
+  "total": 224,
+  "disagreements": 0,
+  "ledger_complete": 240,
+  "ledger_total": 240,
+  "unresolved_with_reason": 32,
+  "unresolved_reason_total": 32,
+  "method": "Controller checked all eight confirmation conditions for positives against raw fields and the frame lock. A seeded non-positive sample was checked for precedence, exposure, evidence plausibility and reason codes."
+}

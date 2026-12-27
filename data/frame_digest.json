@@ -1,0 +1,73 @@
+{
+  "size": 240,
+  "owners": 229,
+  "screened": 348,
+  "shortfall": 0,
+  "pilot_overlap": 0,
+  "selected_additional": 225,
+  "selected_top_up": 15,
+  "selected_evidence_counts": {
+    "E-DOC": 263,
+    "E-SCRIPTS": 193,
+    "E-ROOT": 192,
+    "E-BINPATH": 102,
+    "E-BIN": 33,
+    "E-LOADER": 17,
+    "E-PLUGIN": 15,
+    "E-ACTION": 6
+  },
+  "pre_lock_replacements": [
+    {
+      "repository": "Q00/ouroboros",
+      "reason": "clone timeout"
+    }
+  ],
+  "post_lock_replacements": 0,
+  "selection_seed": 20261227,
+  "size_cap_kb": 102400,
+  "pushed_since": "2024-01-01",
+  "archived": false,
+  "fork": false,
+  "requires_spdx": true,
+  "strata": {
+    "S1": {
+      "screened_additional": 100,
+      "additional_pass": 70,
+      "screened_unscreened": 24,
+      "unscreened_pass": 12,
+      "selected": 80,
+      "shortfall": 0,
+      "topics_minimum_stars": {
+        "cli": 100
+      }
+    },
+    "S2": {
+      "screened_additional": 100,
+      "additional_pass": 81,
+      "screened_unscreened": 0,
+      "unscreened_pass": 0,
+      "selected": 80,
+      "shortfall": 0,
+      "topics_minimum_stars": {
+        "dotfiles": 100,
+        "installer": 50,
+        "package-manager": 100
+      }
+    },
+    "S3": {
+      "screened_additional": 100,
+      "additional_pass": 75,
+      "screened_unscreened": 24,
+      "unscreened_pass": 11,
+      "selected": 80,
+      "shortfall": 0,
+      "topics_minimum_stars": {
+        "vim-plugin": 100,
+        "tmux-plugin": 50,
+        "zsh-plugin": 50,
+        "github-action": 100,
+        "automation": 100
+      }
+    }
+  }
+}

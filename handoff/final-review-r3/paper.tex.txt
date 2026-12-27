@@ -1,0 +1,96 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\title{CheckoutShebang: Direct-Launch Incompatibility\protect\\Under Git Line-Ending Conversion}
+\author{P120}
+\date{December 27, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We confirmed checkout-induced direct-launch incompatibility in 194/240 (80.8\%) repositories in a frozen, balanced, historically screened frame. Treatment used \texttt{core.autocrlf=true}. Reference used \texttt{core.autocrlf=false}. Both checkouts used the same pin and repository attributes were respected. Historical bounds were [194/240, 210/240]. Under the frozen clean-entry criterion they are [194/240, 211/240]; combined strict clean-entry and strict-eligibility bounds are [193/240, 211/240]. Track B passed. S5 cross-environment replay was not evaluated. Both runs used fresh clones on one VM.
+\end{abstract}
+
+\section{Introduction}
+Git can convert line feeds to carriage return plus line feed at checkout. Linux direct launch can then include the carriage return in the interpreter path or the program argument to \texttt{/usr/bin/env}. A path-specific \texttt{text eol=lf} attribute can prevent this conversion \cite{attributes}. We measured conversion and interpreter-entry outcomes in a fixed frame.
+
+\section{Method}
+The protocol froze at 01:01:10 UTC on December 27. The frame locked at 01:43:23 UTC. S1 used the GitHub topic \texttt{cli}. S2 used \texttt{dotfiles}, \texttt{installer} and \texttt{package-manager}. S3 used \texttt{vim-plugin}, \texttt{tmux-plugin}, \texttt{zsh-plugin}, \texttt{github-action} and \texttt{automation}. The star minimum was 50 for installer, tmux-plugin and zsh-plugin, and 100 for the other topics. Discovery required a push since January 1, 2024, at most 102400 KB and an SPDX license. We excluded archived repositories and forks and shuffled with seed 20261227.
+
+We screened 348 repositories in frozen order, starting with 100 prior pins per stratum, then topped up S1 and S3. The first 80 passers per stratum covered 229 owners, with one replacement before lock and zero after lock. The separate pilot used broader eligibility.
+
+We screened up to 200 tracked mode-100755 paths for shebangs, with test, fixture, example and vendor exclusions. Distribution evidence came from metadata, documentation or loader references, and paths such as root and bin. Weak evidence excluded hidden or CI paths and test names. The screen read up to 24 metadata blobs at the pin, with a 256 KiB prefix per blob. It selected up to five launchers by evidence rank, repository-name stem match, directory preference, depth and a hash tie-break.
+
+Frozen section 3 requires whole-token documentation and loader mentions. Historical screening accepted unrestricted path substrings and a slash after a basename. All confirming launchers relied only on documentation or loader evidence in 15/194 positive repositories. The packaged classifier applies the frozen rule.
+
+Static revalidation checked 249/249 passers. 0/249 were unverified. It found changes in 35/249 passers. The evidenced launcher set changed in 4/249 and evidence categories on retained paths changed in 31/249. Ordered selections changed in 11/249, including 10/240 locked repositories. All launcher evidence was lost in 1/240 locked repositories. The selection changed in 1/9 spare passers.
+
+Historical outcomes used the locked launchers. The stricter token rule cannot make screened-out repositories eligible. Of the 10 locked selection-changed repositories, all historical positives, 9 retain an already-confirmed launcher in the strict top-5 selection; only \texttt{matheusml/zsh-ai} loses all confirmed launchers and distribution evidence. Combined strict clean-entry and strict-eligibility sensitivity, retaining denominator 240 and treating that repository as unresolved: F 193/240, 18/240 unresolved, 222/240 conclusive and stable, bounds [193/240, 211/240], complete-case 193/222 (86.9\%). B4 and B8 still clear 216/240.
+
+\section{Launch observations and outcomes}
+We used fresh Git clones that respected repository attributes and bind-mounted a trusted shim over the intended interpreter in a user and mount namespace. The shim recorded argv and exited at entry. Reference success required the launcher path and clean argv. Reversal removed carriage returns from the shebang of a diagnostic treatment copy and required clean entry. The parser covered absolute interpreter paths with one optional argument and \texttt{/usr/bin/env <prog>} without flags. Shebangs with NUL or at least 256 bytes were unsupported. The launch timeout was 5 s and the repository budget was 600 s.
+
+Each run had 172 direct-form and 279 env-form confirming launchers with an additional recorded attempt apiece. Direct attempts returned ENOENT with no child exit status, consistent with failure before entry. This observation gives no evidence that a body ran. Env lookups exited 127. The packaged tool observes direct ENOENT inside the mount namespace and repeats only the guarded env lookup outside it.
+
+The precedence order was F confirmed, D replay disagreement, T timeout, A unavailable, U unsupported, B blocked reference, X other unresolved, E converted with clean entry, and N no conversion with clean entries. The controller audited locked (historically screened) distribution evidence, clean reference entry, conversion, the expected treatment failure, interpreter presence, reversal, same-path replay and competing explanations. The audit was script-assisted and non-blind.
+
+\section{Results}
+Exposure was 208/240 (86.7\%) in each run. Historical conclusive coverage was 224/240 (93.3\%) with 16/240 unresolved. The runs agreed on 240/240 codes and replayed all 194/194 positives at the same launcher path.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & F & E & N & B & U & T & A & D & X \\
+\midrule
+Run 1 & 194 & 1 & 29 & 14 & 2 & 0 & 0 & 0 & 0 \\
+Run 2 & 194 & 1 & 29 & 14 & 2 & 0 & 0 & 0 & 0 \\
+Paired D & 194 & 1 & 29 & 14 & 2 & 0 & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\quad
+\begin{tabular}{lrrrrrr}
+\toprule
+Stratum & F & Exposure & E & N & B & U \\
+\midrule
+S1 & 61/80 & 64/80 & 0 & 14 & 4 & 1 \\
+S2 & 67/80 & 72/80 & 1 & 8 & 3 & 1 \\
+S3 & 66/80 & 72/80 & 0 & 7 & 7 & 0 \\
+\bottomrule
+\end{tabular}
+\caption{Historical outcomes per run and by stratum.}
+\end{table}
+
+B1 required 12/240 confirmations and observed 194/240. B2 required 8 owners and observed 186/229 sampled owners. B3 required at least two confirmations in each of two strata. It observed 61/80, 67/80 and 66/80. B4 required 216/240 conclusive and observed 224/240. B5 required 228/240 code agreements and observed 240/240. B6 required 19/20 positive replay and observed 194/194. B7 required 1/25 after removing the largest positive owner and observed 192/238. B8 required 216/240 stable and 1/25 confirmed among stable. It observed 224/240 stable and 194/224 confirmed. B9 required all eight conditions for each positive and observed 194/194 against the historically screened lock; condition 1 under frozen section 3 is closed by the strict-eligibility sensitivity above. B10 required and observed 12/12 controls per run. B11 required authentic treatment at the pin in both runs for every positive and observed 194/194.
+
+S1 required 24/240 exposures and observed 208/240. S2 required 228/240 exposure agreements and observed 240/240. S3 required all positives and 30 seeded non-positives and covered 194/194 and 30/30. S4 required 19/20 audit agreement and observed 224/224. S5 cross-environment replay was not evaluated (single VM). S6 required and logged 240/240 records. S7 required reasons for every unresolved record and observed 32/32 across both runs. Track A was ineligible because Track B passed.
+
+\subsection{Strict clean-entry sensitivity}
+Both runs coded \texttt{kdeldycke/meta-package-manager} as E. The treatment shim reached entry with \texttt{-f} followed by a carriage return in argv and recorded \texttt{success=false}. Frozen E requires clean entry. Coding this case as X gives E 0/240, X 1/240, 17/240 unresolved and 223/240 conclusive in each run. The bounds are [194/240, 211/240]. Strict complete-case sensitivity is 194/223 (87.0\%). B4 still clears 216/240. B8 still clears 216/240 stable and 1/25 confirmed among stable with 223/240 and 194/223. S7 covers 34/34 unresolved records with reasons.
+
+\subsection{Static baseline and other sensitivities}
+A static rule predicted failure from observed conversion. Against confirmed F it yielded TP 194, FP 14, FN 0 and TN 32. Historically the false positives included one recorded E and 13 unresolved cases. In strict accounting, zero qualify as E and all 14 are unresolved. Those cases account for 14/208 exposed repositories.
+
+Removing the largest positive owner, \texttt{adnanhodzic}, left 192/238 (80.7\%) confirmed. Removing the largest sampled owner, \texttt{sindresorhus}, left 194/237 (81.9\%). The historical stable subset and complete-case sensitivity were 194/224 (86.6\%). The first selected launcher alone yielded 185/240 (77.1\%), with launchers 2--5 accounting for 9/194 confirmations.
+
+\section{Discussion}
+Distribution evidence is an operational eligibility proxy. Location-only evidence supported all confirming launchers in 64/194 positive repositories. Actual distribution, downstream invocation and user impact were not established.
+
+The estimate is conditional on the balanced frame and its selection cap. GitHub-wide prevalence and temporal trends remain unknown. The 194 positives represent 186 owners. The parser limits coverage, and the replay used a single environment. The separate pilot found F 31/36, B 3/36 and N 2/36.
+
+\section{Related work}
+ShellCheck flags literal carriage returns \cite{shellcheck}. Pre-commit hooks check shebang consistency and mixed line endings. Their documentation describes the gap when Git converts bytes after the hook \cite{hooks}. EditorConfig Checker and attribute generators help enforce and configure line endings \cite{editorconfig,generator}. Git's \texttt{ls-files --eol} reports existing line endings \cite{lsfiles}. Prior portability research examines Python test behavior and issue categories \cite{portability}. A prior search found no study combining paired authentic checkouts with interpreter-entry confirmation in a sampled frame.
+
+\begin{thebibliography}{9}
+\small
+\bibitem{attributes} Git. \emph{gitattributes}. \url{https://git-scm.com/docs/gitattributes/2.10.5.html}
+\bibitem{lsfiles} Git. \emph{git ls-files}. \url{https://git-scm.com/docs/git-ls-files}
+\bibitem{shellcheck} ShellCheck SC1017. \url{https://www.shellcheck.net/wiki/SC1017}
+\bibitem{hooks} Pre-commit hooks. \url{https://pypi.org/project/pre-commit-hooks/4.6.0/}
+\bibitem{editorconfig} EditorConfig Checker. \url{https://github.com/editorconfig-checker/editorconfig-checker}
+\bibitem{generator} Gitattributes generator. \url{https://webp.pl/en/gitattributes-generator}
+\bibitem{portability} Silva, Farahat and d'Amorim. \emph{An Empirical Analysis of Cross-OS Portability Issues in Python Projects}. MSR '26. \url{https://arxiv.org/abs/2609.25531}
+\end{thebibliography}
+\end{document}

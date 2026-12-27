@@ -1,0 +1,777 @@
+{
+ "project": "P120 CheckoutShebang",
+ "estimand": "Confirmed-failure discovery rate for checkout-induced direct-launch incompatibility in the frozen, balanced, historically screened frame under authentic core.autocrlf=true versus core.autocrlf=false checkouts of the same pinned commit, with repository attributes respected.",
+ "claim_boundary": "No GitHub-wide prevalence, natural category proportions, user-incident rate, maintainer-defect rate, or time trend follows from this design. Pilot and main results are kept separate.",
+ "hashes": {
+  "protocol": {
+   "sha256": "8735725425d04e14c66d876e9a93375a55b519bb0b1f68ac959e114ce40ef749",
+   "frozen_utc": "2026-12-27T01:01:10Z"
+  },
+  "frame_lock": {
+   "sha256": "a2048d3fdcaa0e504c239f33661037e5a7dd8ddd5ccc4d4b6ca99287b55a323c",
+   "locked_utc": "2026-12-27T01:43:23Z"
+  }
+ },
+ "pilot": {
+  "size": 36,
+  "F": 31,
+  "B": 3,
+  "N": 2,
+  "exposure": 33,
+  "reference_launch": 34,
+  "repeatability": 36,
+  "controls": [
+   12,
+   12
+  ],
+  "minimum_additional_eligible_pins": 300,
+  "minimum_additional_per_stratum": 100,
+  "distribution_evidence_required": false,
+  "pooled": false,
+  "independent_reclones": [
+   {
+    "repository": "hwdsl2/openvpn-install",
+    "form": "direct",
+    "exit": 127
+   },
+   {
+    "repository": "erikw/tmux-dark-notify",
+    "form": "env",
+    "exit": 127
+   }
+  ]
+ },
+ "frame": {
+  "size": 240,
+  "owners": 229,
+  "screened": 348,
+  "shortfall": 0,
+  "pilot_overlap": 0,
+  "selected_additional": 225,
+  "selected_top_up": 15,
+  "selected_evidence_counts": {
+   "E-DOC": 263,
+   "E-SCRIPTS": 193,
+   "E-ROOT": 192,
+   "E-BINPATH": 102,
+   "E-BIN": 33,
+   "E-LOADER": 17,
+   "E-PLUGIN": 15,
+   "E-ACTION": 6
+  },
+  "pre_lock_replacements": [
+   {
+    "repository": "Q00/ouroboros",
+    "reason": "clone timeout"
+   }
+  ],
+  "post_lock_replacements": 0,
+  "selection_seed": 20261227,
+  "size_cap_kb": 102400,
+  "pushed_since": "2024-01-01",
+  "archived": false,
+  "fork": false,
+  "requires_spdx": true,
+  "strata": {
+   "S1": {
+    "screened_additional": 100,
+    "additional_pass": 70,
+    "screened_unscreened": 24,
+    "unscreened_pass": 12,
+    "selected": 80,
+    "shortfall": 0,
+    "topics_minimum_stars": {
+     "cli": 100
+    }
+   },
+   "S2": {
+    "screened_additional": 100,
+    "additional_pass": 81,
+    "screened_unscreened": 0,
+    "unscreened_pass": 0,
+    "selected": 80,
+    "shortfall": 0,
+    "topics_minimum_stars": {
+     "dotfiles": 100,
+     "installer": 50,
+     "package-manager": 100
+    }
+   },
+   "S3": {
+    "screened_additional": 100,
+    "additional_pass": 75,
+    "screened_unscreened": 24,
+    "unscreened_pass": 11,
+    "selected": 80,
+    "shortfall": 0,
+    "topics_minimum_stars": {
+     "vim-plugin": 100,
+     "tmux-plugin": 50,
+     "zsh-plugin": 50,
+     "github-action": 100,
+     "automation": 100
+    }
+   }
+  }
+ },
+ "main": {
+  "size": 240,
+  "run1": {
+   "F": 194,
+   "E": 1,
+   "N": 29,
+   "B": 14,
+   "U": 2,
+   "T": 0,
+   "A": 0,
+   "D": 0,
+   "X": 0
+  },
+  "run2": {
+   "F": 194,
+   "E": 1,
+   "N": 29,
+   "B": 14,
+   "U": 2,
+   "T": 0,
+   "A": 0,
+   "D": 0,
+   "X": 0
+  },
+  "exposure": [
+   208,
+   208
+  ],
+  "conclusive": [
+   224,
+   224
+  ],
+  "agreement": 240,
+  "exposure_agreement": 240,
+  "positive_replay": [
+   194,
+   194
+  ],
+  "same_launcher_path": [
+   194,
+   194
+  ],
+  "confirmed_owners": 186,
+  "Q": 16,
+  "bounds": [
+   [
+    194,
+    240
+   ],
+   [
+    210,
+    240
+   ]
+  ],
+  "rates_percent": {
+   "confirmed": 80.8,
+   "exposure": 86.7,
+   "conclusive": 93.3,
+   "bounds": [
+    80.8,
+    87.5
+   ]
+  },
+  "track_b": "pass",
+  "track_a": "not_invoked",
+  "track_a_only_unmet_criterion": "eligibility",
+  "controls": [
+   [
+    12,
+    12
+   ],
+   [
+    12,
+    12
+   ]
+  ],
+  "all_conditions": [
+   194,
+   194
+  ],
+  "authentic_pinned_treatment_both_runs": [
+   194,
+   194
+  ]
+ },
+ "strata": {
+  "S1": {
+   "run1": {
+    "F": 61,
+    "E": 0,
+    "N": 14,
+    "B": 4,
+    "U": 1,
+    "T": 0,
+    "A": 0,
+    "D": 0,
+    "X": 0
+   },
+   "run2": {
+    "F": 61,
+    "E": 0,
+    "N": 14,
+    "B": 4,
+    "U": 1,
+    "T": 0,
+    "A": 0,
+    "D": 0,
+    "X": 0
+   },
+   "exposure_run1": 64,
+   "agreement": 80,
+   "sampled": 80
+  },
+  "S2": {
+   "run1": {
+    "F": 67,
+    "E": 1,
+    "N": 8,
+    "B": 3,
+    "U": 1,
+    "T": 0,
+    "A": 0,
+    "D": 0,
+    "X": 0
+   },
+   "run2": {
+    "F": 67,
+    "E": 1,
+    "N": 8,
+    "B": 3,
+    "U": 1,
+    "T": 0,
+    "A": 0,
+    "D": 0,
+    "X": 0
+   },
+   "exposure_run1": 72,
+   "agreement": 80,
+   "sampled": 80
+  },
+  "S3": {
+   "run1": {
+    "F": 66,
+    "E": 0,
+    "N": 7,
+    "B": 7,
+    "U": 0,
+    "T": 0,
+    "A": 0,
+    "D": 0,
+    "X": 0
+   },
+   "run2": {
+    "F": 66,
+    "E": 0,
+    "N": 7,
+    "B": 7,
+    "U": 0,
+    "T": 0,
+    "A": 0,
+    "D": 0,
+    "X": 0
+   },
+   "exposure_run1": 72,
+   "agreement": 80,
+   "sampled": 80
+  }
+ },
+ "gates": {
+  "B1": {
+   "observed": [
+    194,
+    240
+   ],
+   "required": [
+    12,
+    240
+   ],
+   "status": "pass"
+  },
+  "B2": {
+   "observed": 186,
+   "required": 8,
+   "status": "pass"
+  },
+  "B3": {
+   "observed": [
+    61,
+    67,
+    66
+   ],
+   "required": {
+    "min_F": 2,
+    "min_strata": 2
+   },
+   "status": "pass"
+  },
+  "B4": {
+   "observed": [
+    224,
+    240
+   ],
+   "required": [
+    216,
+    240
+   ],
+   "status": "pass"
+  },
+  "B5": {
+   "observed": [
+    240,
+    240
+   ],
+   "required": [
+    228,
+    240
+   ],
+   "status": "pass"
+  },
+  "B6": {
+   "observed": [
+    194,
+    194
+   ],
+   "required": [
+    19,
+    20
+   ],
+   "status": "pass"
+  },
+  "B7": {
+   "observed": [
+    192,
+    238
+   ],
+   "required": [
+    1,
+    25
+   ],
+   "status": "pass"
+  },
+  "B8": {
+   "observed": {
+    "stable": 224,
+    "F": 194
+   },
+   "required": {
+    "stable": 216,
+    "F_rate": [
+     1,
+     25
+    ]
+   },
+   "status": "pass"
+  },
+  "B9": {
+   "observed": [
+    194,
+    194
+   ],
+   "required": "all positives satisfy all eight confirmation conditions",
+   "status": "pass"
+  },
+  "B10": {
+   "observed": [
+    [
+     12,
+     12
+    ],
+    [
+     12,
+     12
+    ]
+   ],
+   "required": [
+    12,
+    12
+   ],
+   "status": "pass"
+  },
+  "B11": {
+   "observed": [
+    194,
+    194
+   ],
+   "required": "all positives authentic at the pin in both runs",
+   "status": "pass"
+  }
+ },
+ "secondary": {
+  "S1": {
+   "observed": [
+    208,
+    240
+   ],
+   "required": [
+    24,
+    240
+   ],
+   "status": "pass"
+  },
+  "S2": {
+   "observed": [
+    240,
+    240
+   ],
+   "required": [
+    228,
+    240
+   ],
+   "status": "pass"
+  },
+  "S3": {
+   "observed": {
+    "positive": 194,
+    "non_positive": 30
+   },
+   "required": "all positives and 30 seeded non-positives",
+   "status": "pass"
+  },
+  "S4": {
+   "observed": [
+    224,
+    224
+   ],
+   "required": [
+    19,
+    20
+   ],
+   "status": "pass"
+  },
+  "S5": {
+   "observed": "single VM; both runs used fresh clones in the same environment",
+   "required": "cross-environment replay",
+   "status": "not_evaluated"
+  },
+  "S6": {
+   "observed": [
+    240,
+    240
+   ],
+   "required": [
+    240,
+    240
+   ],
+   "status": "pass"
+  },
+  "S7": {
+   "observed": [
+    32,
+    32
+   ],
+   "required": "all unresolved outcomes in both runs",
+   "status": "pass"
+  }
+ },
+ "static_baseline": {
+  "rule": "Conversion observed (exposure) predicts failure, without launch observation.",
+  "TP": 194,
+  "FP": 14,
+  "FN": 0,
+  "TN": 32,
+  "FP_E": 1,
+  "FP_unresolved": 13,
+  "FP_N": 0,
+  "N": 29
+ },
+ "sensitivities": {
+  "largest_positive_owner": {
+   "owner": "adnanhodzic",
+   "removed_sampled": 2,
+   "removed_positives": 2,
+   "remaining_sampled": 238,
+   "remaining_positives": 192,
+   "rate": 0.8067226890756303,
+   "pass": true,
+   "rate_percent": 80.7
+  },
+  "largest_sample_owner": {
+   "owner": "sindresorhus",
+   "removed_sampled": 3,
+   "removed_positives": 0,
+   "remaining_sampled": 237,
+   "remaining_positives": 194,
+   "rate": 0.8185654008438819,
+   "pass": true,
+   "rate_percent": 81.9
+  },
+  "stable": {
+   "size": 224,
+   "F": 194,
+   "rate_percent": 86.6,
+   "excluded": {
+    "B": 14,
+    "U": 2
+   }
+  },
+  "complete_case": {
+   "F": 194,
+   "size": 224,
+   "rate_percent": 86.6,
+   "label": "sensitivity only"
+  },
+  "first_launcher": {
+   "F": 185,
+   "size": 240,
+   "rate_percent": 77.1,
+   "dependent_positives": [
+    9,
+    194
+   ]
+  },
+  "paired_D": {
+   "distribution": {
+    "F": 194,
+    "E": 1,
+    "N": 29,
+    "B": 14,
+    "U": 2,
+    "T": 0,
+    "A": 0,
+    "D": 0,
+    "X": 0
+   },
+   "disagreements": 0
+  }
+ },
+ "audit": {
+  "controller": true,
+  "script_assisted": true,
+  "blind": false,
+  "independent_of_summary_code": true,
+  "positive_checked": 194,
+  "confirmation_conditions": 8,
+  "non_positive_checked": 30,
+  "sample_seed": 20261227,
+  "initial_agreed": 224,
+  "total": 224,
+  "disagreements": 0,
+  "ledger_complete": 240,
+  "ledger_total": 240,
+  "unresolved_with_reason": 32,
+  "unresolved_reason_total": 32,
+  "method": "Controller checked all eight confirmation conditions for positives against raw fields and the frame lock. A seeded non-positive sample was checked for precedence, exposure, evidence plausibility and reason codes."
+ },
+ "resources": {
+  "run1": {
+   "repository_runs": 240,
+   "sum_repo_seconds": 3619.836,
+   "max_repo_seconds": 202.217,
+   "controls_wall_seconds": 19.902,
+   "earliest_repo_start_utc": "2026-12-27T01:43:56.013565+00:00",
+   "latest_repo_end_utc": "2026-12-27T02:04:22.895039+00:00",
+   "repo_timestamp_span_seconds": 1226.881
+  },
+  "run2": {
+   "repository_runs": 240,
+   "sum_repo_seconds": 5046.552,
+   "max_repo_seconds": 216.846,
+   "controls_wall_seconds": 77.846,
+   "earliest_repo_start_utc": "2026-12-27T02:05:50.954762+00:00",
+   "latest_repo_end_utc": "2026-12-27T02:35:14.676436+00:00",
+   "repo_timestamp_span_seconds": 1763.722
+  },
+  "spend_usd": 0,
+  "concurrency": 3,
+  "repository_budget_seconds": 600,
+  "launch_timeout_seconds": 5,
+  "run2_restart_after": 129,
+  "run2_remeasured": 0,
+  "run2_replaced": 0,
+  "scratch_clones_deleted": true,
+  "repository_bodies_executed": false
+ },
+ "screening_change": {
+  "after_checkpoints": 31,
+  "from": "partial with per-blob lazy fetches",
+  "to": "full depth-1 clone",
+  "changed_eligibility_or_selection": false,
+  "executable_cap": 200,
+  "metadata_file_cap": 24,
+  "blob_prefix_bytes": 262144,
+  "launcher_cap": 5
+ },
+ "novelty": {
+  "verdict": "CONTINUE",
+  "trend": "not_verified",
+  "web_search_queries": 15
+ },
+ "deviations": [
+  {
+   "id": "eligibility-token-boundaries",
+   "description": "Frozen section 3 requires whole-token documentation and loader mentions. Historical screening accepted unrestricted path substrings and a slash following a basename. The packaged classifier applies the frozen rule. Screened-out repositories cannot gain eligibility under the stricter token rule. Historical outcomes used the original launcher selections. Of the 10 locked repositories with ordered-selection changes, all historical positives, 9 retain at least one already-confirmed launcher in the strict top-5 selection, so their F survives without re-measurement; only matheusml/zsh-ai loses all confirmed launchers and all distribution evidence and would exit the frame under the frozen rule (no spare was promoted or measured). Combined strict clean-entry plus strict-eligibility sensitivity, retaining the 240 denominator and treating that repository as unresolved rather than confirmed: F 193/240, 18/240 unresolved, 222/240 conclusive and stable, bounds [193/240, 211/240], complete-case 193/222 (86.9%). B4 still clears 216/240 and B8 still clears 216 stable and 1/25 confirmed among stable."
+  },
+  {
+   "id": "clean-entry",
+   "description": "The sole historical E case reached the treatment shim with a carriage return in argv and success=false in both runs. Frozen E requires clean entry. The strict sensitivity classifies the case as X."
+  },
+  {
+   "id": "additional-attempt",
+   "description": "The historical runs recorded an additional direct attempt (ENOENT, no child exit status) and an additional env lookup (exit 127) for every confirming launcher. The packaged tool observes direct ENOENT in its mount namespace and repeats only the guarded env lookup outside it. Direct ENOENT without a child exit status is consistent with pre-entry failure and does not show the body ran."
+  }
+ ],
+ "construct_validity": "Distribution evidence is an operational eligibility proxy. Location-only evidence supported all confirming launchers in 64/194 positive repositories. Actual distribution, downstream invocation and user impact were not established.",
+ "historical_observations": {
+  "doc_loader_only": [
+   15,
+   194
+  ],
+  "location_only": [
+   64,
+   194
+  ],
+  "run1": {
+   "confirming_launchers": 451,
+   "additional_attempts": {
+    "direct": 172,
+    "env": 279
+   }
+  },
+  "run2": {
+   "confirming_launchers": 451,
+   "additional_attempts": {
+    "direct": 172,
+    "env": 279
+   }
+  }
+ },
+ "strict_clean_entry": {
+  "reclassified": {
+   "repository": "kdeldycke/meta-package-manager",
+   "path": "packaging/ppa/debian/rules",
+   "argument": "-f\r",
+   "reached": true,
+   "success": false,
+   "reason": "Treatment shim argv contained a carriage return."
+  },
+  "run1": {
+   "F": 194,
+   "E": 0,
+   "N": 29,
+   "B": 14,
+   "U": 2,
+   "T": 0,
+   "A": 0,
+   "D": 0,
+   "X": 1
+  },
+  "run2": {
+   "F": 194,
+   "E": 0,
+   "N": 29,
+   "B": 14,
+   "U": 2,
+   "T": 0,
+   "A": 0,
+   "D": 0,
+   "X": 1
+  },
+  "unresolved": [
+   17,
+   17
+  ],
+  "conclusive": [
+   223,
+   223
+  ],
+  "bounds": [
+   [
+    194,
+    240
+   ],
+   [
+    211,
+    240
+   ]
+  ],
+  "complete_case": [
+   194,
+   223
+  ],
+  "complete_case_rate_percent": 87.0,
+  "exposed_unresolved": [
+   14,
+   208
+  ],
+  "static_FP": {
+   "E": 0,
+   "unresolved": 14,
+   "N": 0
+  },
+  "B4": {
+   "observed": [
+    223,
+    240
+   ],
+   "status": "pass"
+  },
+  "B8": {
+   "stable": [
+    223,
+    240
+   ],
+   "F": [
+    194,
+    223
+   ],
+   "status": "pass"
+  },
+  "S7": [
+   34,
+   34
+  ]
+ },
+ "eligibility_revalidation": {
+  "total": 249,
+  "checked": 249,
+  "unverified": 0,
+  "affected_repositories": 35,
+  "frame_selected_unverified": 0,
+  "frame_selected_confirmed_unverified": 0,
+  "evidenced_set_changes": 4,
+  "evidence_category_changes": 31,
+  "selected_launcher_changes": 11,
+  "frame_selected_launcher_changes": 10,
+  "frame_selected_confirmed_with_selection_changes": 10,
+  "selected_repos_losing_all_evidenced_launchers": 1,
+  "spare_passers_affected": 1
+ },
+ "strict_eligibility_sensitivity": {
+  "selection_changed_locked": 10,
+  "selection_changed_confirmed": 10,
+  "retain_confirmed_launcher_in_strict_top5": 9,
+  "lose_all_confirmed_launchers": 1,
+  "evicted_repository": "matheusml/zsh-ai",
+  "spare_promoted": false,
+  "combined_strict_clean_entry_and_eligibility": {
+   "denominator": 240,
+   "F": 193,
+   "unresolved": 18,
+   "conclusive": 222,
+   "stable": 222,
+   "bounds": [
+    [
+     193,
+     240
+    ],
+    [
+     211,
+     240
+    ]
+   ],
+   "complete_case": [
+    193,
+    222
+   ],
+   "B4": "pass",
+   "B8": "pass"
+  }
+ }
+}
